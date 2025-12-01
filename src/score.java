@@ -21,7 +21,7 @@ public class score {
             System.out.println("FAIL");
         }
         else {
-            System.out.println("Invalid score");
+            //System.out.println("Invalid score");
         }
 
     }
